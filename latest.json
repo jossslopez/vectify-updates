@@ -1,0 +1,11 @@
+{
+  "version": "3.0.0",
+  "notes": "Interfaz nueva: pantalla de inicio visual, panel por pestañas, sugerencias, mesas de trabajo con nombre libre y actualizaciones automáticas.",
+  "pub_date": "2026-12-26T12:12:50Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTek1sdkZPdUlCcjE3NWd2SDZKL3ZIMjVEZU9wNE9KemxyRW9oNEtyanREUm85UFI0eS9tbXBZYlBJTEN6UUhLak5NVnNKU1E1RFdaZGdqN0ZjMktBVUtQcHhsclJiTlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg3MTcwCWZpbGU6VmVjdGlmeS5hcHAudGFyLmd6CmNxcUxKenhMeE9pam9wWFBSSzZyQ1ExRkxQbGViQVJwRmtEcVFKd2FaTS9RcDdWVlFpdThsM1U3RkxYNTlPcThXcUhhZTdOV0JHYUJWUjUveUZLZEJRPT0K",
+      "url": "https://raw.githubusercontent.com/jossslopez/vectify-updates/main/versiones/3.0.0/Vectify.app.tar.gz"
+    }
+  }
+}
