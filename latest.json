@@ -1,11 +1,11 @@
 {
-  "version": "3.0.1",
-  "notes": "Los SVG se abren bien: con su tamaño real y sus capas, los textos siguen siendo texto editable con su fuente (también por nombre PostScript, como AlbraLight o Jost-Medium) y los colores son los del archivo. Si falta una fuente, Vectify te avisa en vez de cambiarla sin decir nada, y la pone sola cuando la instalas.",
-  "pub_date": "2026-12-26T16:31:59Z",
+  "version": "3.0.2",
+  "notes": "Pestañas de documentos: ahora puedes tener varios archivos abiertos a la vez, cada uno en su pestaña con su propio deshacer, zoom y aviso de cambios sin guardar. En Abrir puedes elegir varios archivos de golpe, y también soltarlos sobre la barra de pestañas. ⌘W cierra el documento y Ctrl+Tab pasa al siguiente. Incluye también la mejora de los SVG (capas, textos editables con su fuente y colores exactos).",
+  "pub_date": "2026-12-30T18:57:23Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTek1sdkZPdUlCcjUranZvTmc0dHEwWVNPNHY3RFFwa3pMclZjVTRnem9vMlIxd3kvUHkzU1YxU04rVVRYalFLK1hmbEhVRzJldHNRTGdUQ0VpLzUwaDlUbjFCZkpJZ1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzAyNzAwCWZpbGU6VmVjdGlmeS5hcHAudGFyLmd6CmxUb1cwaTAyWkxzclVOaXp5RTZHM0NMc3RHTVFmU01kUWtCQjd2Vk5nNStUQ3lEbnBpLzJNNmJRWXRlblcraFM4U2lGWTRCd3BaeHBMUS8yWjdFNkRnPT0K",
-      "url": "https://raw.githubusercontent.com/jossslopez/vectify-updates/main/versiones/3.0.1/Vectify.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTek1sdkZPdUlCcjBIaWhLVWh0eXM4eUp4bEk4alpndWpjdXpYWmRYYk5IUzdreXNJTWlxUCtOOGhYWCtuUTBZNnh2RmZjcjh3YnJSenorNXEycFYyVDg1ZVk0Sm4zOVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU3MDI3CWZpbGU6VmVjdGlmeS5hcHAudGFyLmd6CkV3eTVGaWk1TStoYjZGOVNDcldNKzhwSUpIYkJtRjF0WEJOVnpYVzV2WWViUElvZlVHNVJldjFXU0RGWXRndjVTdXpLNE84U1ZjZi9nNHBUcG5hUERnPT0K",
+      "url": "https://raw.githubusercontent.com/jossslopez/vectify-updates/main/versiones/3.0.2/Vectify.app.tar.gz"
     }
   }
 }
